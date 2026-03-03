@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gallery</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            background-color: #1e272e;
+            font-family: 'Poppins', sans-serif;
+            color: white;
+            overflow: hidden;
+        }
+
+        h2 {
+            text-align: center;
+            padding: 20px;
+            letter-spacing: 2px;
+        }
+
+        hr {
+            width: 60%;
+            border: 1px solid #00cec9;
+        }
+
+        .gallery {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            margin-top: 20px;
+            animation: scrollDown 10s linear infinite;
+        }
+
+        .gallery img {
+            width: 250px;
+            height: 200px;
+            border-radius: 10px;
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        @keyframes scrollDown {
+            0% { transform: translateY(-100%); }
+            100% { transform: translateY(100%); }
+        }
+    </style>
+</head>
+<body>
+
+<h2>Image Collection</h2>
+<hr>
+
+<div class="gallery">
+    <img src="persib1.jpg">
+    <img src="madrid2.jpg">
+    <img src="macan.jpg">
+    <img src="persib2.jpeg">
+    <img src="madrid2.jpg">
+</div>
+
+</body>
+</html>
